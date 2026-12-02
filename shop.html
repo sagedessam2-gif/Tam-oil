@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+  <meta name="theme-color" content="#06111b" />
+  <title>Tam PPE Shop | Personal protective equipment in Egypt</title>
+  <meta name="description" content="Head-to-toe personal protective equipment from Red Wing, Garsport, Grippaz, JSP, Bollé Safety, Optrel and more, cleared through Tam’s Duty Free Zone. Request a quote by WhatsApp or email." />
+  <link rel="icon" href="https://tamoilfield.org/wp-content/uploads/2021/09/colored.svg" />
+</head>
+<body data-page="shop">
+<!--@nav-->
+
+<main id="main">
+  <section class="page-hero" aria-labelledby="shop-title">
+    <div class="photo-bg"><img data-parallax src="/images/rig-night.webp" alt="" width="735" height="1300" /></div>
+    <div class="container page-hero__grid">
+      <div class="page-hero__copy">
+        <p class="hero__fact"><span class="dot" aria-hidden="true"></span>Duty Free Zone · Customs clearance · Premium brands</p>
+        <h1 id="shop-title">Tam PPE Shop: protection from head to toe</h1>
+        <p class="lede">Safety footwear, gloves, eye, head, hearing, respiratory and fall protection for oil, gas and industrial sites in Egypt and the Middle East. Choose what you need and we reply with a quote.</p>
+        <div class="btn-row">
+          <a class="btn" href="#catalogue">Browse the catalogue <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+          <a class="btn btn--secondary" href="https://wa.me/201222294948" target="_blank" rel="noopener"><i data-lucide="message-circle" aria-hidden="true"></i>Quick order: +20 122 229 4948</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-label="Why order from Tam">
+    <div class="container">
+      <ul class="promises" role="list" data-promises data-reveal-stagger></ul>
+    </div>
+  </section>
+
+  <section class="section" id="catalogue" aria-labelledby="catalogue-title" style="padding-top: 0">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <h2 id="catalogue-title">Catalogue</h2>
+        <p class="lede">Prices depend on quantity and stock, so every item is quoted. Send the list by WhatsApp or email and our team replies with availability and price.</p>
+      </div>
+
+      <div class="catalogue">
+        <aside class="filters" aria-label="Filters">
+          <fieldset class="filter-list">
+            <legend>Category</legend>
+            <div data-cat-buttons style="display:grid;gap:4px"></div>
+          </fieldset>
+          <div class="filter-mobile">
+            <label for="cat-select">Category</label>
+            <select id="cat-select" data-cat-select></select>
+          </div>
+          <div class="filter-brand">
+            <label for="brand-select">Brand</label>
+            <select id="brand-select" data-brand-select></select>
+          </div>
+        </aside>
+
+        <div>
+          <p class="catalogue__status" role="status" data-status></p>
+          <ul class="cat-grid" role="list" data-categories></ul>
+
+          <div class="section-head" style="margin-top: var(--s-9); margin-bottom: var(--s-5)">
+            <h3>Products</h3>
+            <p class="muted">Real photos from the Tam PPE Shop. Open a product and drag to turn it through its views.</p>
+          </div>
+          <ul class="product-grid" role="list" data-products></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="brands" aria-labelledby="brands-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <h2 id="brands-title">Brands we supply</h2>
+        <p class="lede">Choose a brand to see its featured items, or ask us for its full range.</p>
+      </div>
+      <ul class="brand-cloud" role="list" data-brands data-reveal-stagger></ul>
+    </div>
+  </section>
+</main>
+
+<!--@footer-->
+<script type="module" src="/src/js/pages/shop.js"></script>
+</body>
+</html>

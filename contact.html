@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+  <meta name="theme-color" content="#06111b" />
+  <title>Contact Tam Oilfield Services | New Cairo, Zamalek and Alexandria</title>
+  <meta name="description" content="Contact Tam Oilfield Services: New Cairo branch at Eastown SODIC, head office in Zamalek, the Duty Free Zone facility in Amreya and the Alexandria sales office." />
+  <link rel="icon" href="https://tamoilfield.org/wp-content/uploads/2021/09/colored.svg" />
+</head>
+<body data-page="contact">
+<!--@nav-->
+
+<main id="main">
+  <section class="page-hero" aria-labelledby="contact-title" style="min-height: 0">
+    <div class="photo-bg"><img data-parallax src="/images/platform-sunset.webp" alt="" width="735" height="490" /></div>
+    <div class="container">
+      <div class="page-hero__copy">
+        <h1 id="contact-title">Contact Tam Oilfield Services</h1>
+        <p class="lede">Four offices in Cairo and Alexandria. Call the New Cairo branch, email <a href="mailto:info@tamoilfield.org">info@tamoilfield.org</a>, or send the form below.</p>
+        <div class="btn-row">
+          <a class="btn" href="tel:+20227364529"><i data-lucide="phone" aria-hidden="true"></i><span class="num">+20 2 2736 4529</span></a>
+          <a class="btn btn--secondary" href="#form">Write to us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="offices-title" style="padding-top: var(--s-7)">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="offices-title">Our offices</h2>
+      </div>
+      <div class="offices">
+        <div class="office-tabs" role="tablist" aria-label="Offices" data-office-tabs></div>
+        <div data-office-panels></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="form" aria-labelledby="form-title">
+    <div class="container split">
+      <div class="section-head">
+        <h2 id="form-title">Send us a message</h2>
+        <p class="lede">Ask about a principal’s product, request a quotation or get support. The form opens your email app with the message ready to send to info@tamoilfield.org.</p>
+        <ul class="contact-lines" role="list">
+          <li><i data-lucide="message-circle" aria-hidden="true"></i><a href="https://wa.me/201222294948" target="_blank" rel="noopener">PPE quick order on WhatsApp: <span class="num">+20 122 229 4948</span></a></li>
+          <li><i data-lucide="mail" aria-hidden="true"></i><a href="mailto:careers@tamoilfield.com">Careers: careers@tamoilfield.com</a></li>
+        </ul>
+      </div>
+      <div class="form-card">
+        <form class="form" novalidate data-contact-form>
+          <div class="field">
+            <label for="f-name">Name <span class="req" aria-hidden="true">*</span></label>
+            <input id="f-name" name="name" autocomplete="name" enterkeyhint="next" required aria-describedby="f-name-err" />
+            <p class="field__error" id="f-name-err">Enter your name so we know who to reply to.</p>
+          </div>
+          <div class="field">
+            <label for="f-company">Company</label>
+            <input id="f-company" name="company" autocomplete="organization" enterkeyhint="next" />
+          </div>
+          <div class="field">
+            <label for="f-email">Email <span class="req" aria-hidden="true">*</span></label>
+            <input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" enterkeyhint="next" required aria-describedby="f-email-err" />
+            <p class="field__error" id="f-email-err">Enter an email address like name@company.com.</p>
+          </div>
+          <div class="field">
+            <label for="f-phone">Contact number</label>
+            <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" enterkeyhint="next" aria-describedby="f-phone-help f-phone-err" />
+            <p class="field__help" id="f-phone-help">Include the country code, for example +20.</p>
+            <p class="field__error" id="f-phone-err">Use digits, spaces, + or hyphens only.</p>
+          </div>
+          <div class="field field--full">
+            <label for="f-purpose">Purpose of contact <span class="req" aria-hidden="true">*</span></label>
+            <select id="f-purpose" name="purpose" required aria-describedby="f-purpose-err">
+              <option value="">Choose one</option>
+              <option>Inquiry</option>
+              <option>Request for quotation</option>
+              <option>Support</option>
+              <option>Others</option>
+            </select>
+            <p class="field__error" id="f-purpose-err">Choose what your message is about.</p>
+          </div>
+          <div class="field field--full">
+            <label for="f-message">Message <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="f-message" name="message" required aria-describedby="f-message-err" enterkeyhint="enter"></textarea>
+            <p class="field__error" id="f-message-err">Write a short message, at least 10 characters.</p>
+          </div>
+          <div class="form__foot">
+            <button class="btn" type="submit"><i data-lucide="send" aria-hidden="true"></i>Send message</button>
+            <p class="form__status" role="status" data-form-status></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!--@footer-->
+<script type="module" src="/src/js/pages/contact.js"></script>
+</body>
+</html>
